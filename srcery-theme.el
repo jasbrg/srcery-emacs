@@ -432,7 +432,7 @@
       (,srcery-256-class (:foreground ,srcery-256-green))))
 
    `(tooltip
-     ((,srcery-class (:background ,srcery-bright-blue :foreground ,srcery-bright-white :bold nil :italic nil :underline nil))
+     ((,srcery-class (:background ,srcery-gray-2 :foreground ,srcery-bright-white :bold nil :italic nil :underline nil))
       (,srcery-256-class (:background ,srcery-256-bright-blue :foreground ,srcery-256-bright-white :bold nil :italic nil :underline nil))))
 
    `(vertical-border
