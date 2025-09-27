@@ -353,7 +353,7 @@
       (,srcery-256-class (:foreground ,srcery-256-bright-orange :background ,(if srcery-transparent-background 'unspecified srcery-256-black)))))
 
    `(fringe
-     ((,srcery-class (:foreground ,srcery-bright-white :background ,srcery-black))
+     ((,srcery-class (:foreground ,srcery-bright-white :background ,srcery-gray-2))
       (,srcery-256-class (:foreground ,srcery-256-bright-white :background ,(if srcery-transparent-background 'unspecified srcery-256-black)))))
 
    `(header-line
